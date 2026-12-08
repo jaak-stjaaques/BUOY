@@ -1,6 +1,8 @@
 # BUOY operator manual
 
-## The idea
+## The idea in one minute
+
+<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: a bell buoy ringing over the waves"></p>
 
 ```
 KEYS / ARP -> SEQ -> SCALE -> BELL 1, 2, 3  <- SEA        -> REVERB, ECHO
